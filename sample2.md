@@ -1,1 +1,1 @@
-Dr. Amara Fields reviewed pull request PR-424. PR-424 modifies database/schema.sql. database/schema.sql defines the Customer schema.
+Dr. Amara Fielder reviewed pull request PR-424. PR-424 modifies database/schema.sql. database/schema.sql defines the Customer schema.
